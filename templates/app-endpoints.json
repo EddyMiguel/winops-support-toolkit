@@ -1,0 +1,37 @@
+{
+  "environment": "Estacion-Soporte-Local",
+  "httpEndpoints": [
+    {
+      "name": "API Publica GitHub (Validacion HTTPS/REST)",
+      "url": "https://api.github.com/zen",
+      "expectedStatus": 200,
+      "required": true
+    },
+    {
+      "name": "Portal Microsoft 365 Status / Conectividad",
+      "url": "https://www.microsoft.com",
+      "expectedStatus": 200,
+      "required": true
+    },
+    {
+      "name": "API Interna Local (.NET Web API opcional)",
+      "url": "http://localhost:5000/health",
+      "expectedStatus": 200,
+      "required": false
+    }
+  ],
+  "databasePorts": [
+    {
+      "name": "SQL Server Local (Instancia predeterminada)",
+      "host": "127.0.0.1",
+      "port": 1433,
+      "required": false
+    },
+    {
+      "name": "PostgreSQL Local",
+      "host": "127.0.0.1",
+      "port": 5432,
+      "required": false
+    }
+  ]
+}

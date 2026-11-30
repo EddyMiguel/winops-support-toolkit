@@ -1,0 +1,10 @@
+# Reportes generados localmente (evitar subir datos reales de equipos al repositorio público)
+reports/*
+!reports/.gitkeep
+
+# Temporales de Windows / Editor
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+.vscode/

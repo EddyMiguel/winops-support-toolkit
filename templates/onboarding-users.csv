@@ -1,0 +1,6 @@
+Action,FirstName,LastName,Department,JobTitle,Manager,Location,M365License,TicketId
+Onboarding,María,Pérez Gómez,Finanzas,Analista Contable,Laura Mendoza,Santo Domingo,Microsoft 365 Business Standard,REQ-2026-0101
+Onboarding,Carlos,Ramírez Díaz,Operaciones,Coordinador de Logística,José Castillo,Santo Domingo,Microsoft 365 Business Basic,REQ-2026-0102
+Onboarding,Ana,Peña Núñez,TI,Analista de Soporte N1,Eddy Martínez,Santo Domingo,Microsoft 365 E3,REQ-2026-0103
+Onboarding,Miguel,Peña Soto,Ventas,Ejecutivo Comercial,Sofía Vargas,Santiago,Microsoft 365 Business Standard,REQ-2026-0104
+Offboarding,Luis,Herrera Cruz,Finanzas,Asistente Administrativo,Laura Mendoza,Santo Domingo,Microsoft 365 Business Standard,REQ-2026-0105
